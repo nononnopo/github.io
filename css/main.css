@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+body{
+    /* background: linear-gradient(to bottom, azure, powderblue);
+    margin: 0;
+    padding: 1em; */
+    background-color: whitesmoke;
+}
+
+header{
+    color: whitesmoke;
+    background-color: gray;
+    text-align: center;
+    padding: 10px;
+}
+
+p{
+    color: black;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+.day{
+    border: dashed gray;
+    padding: 10px;
+    margin: 20px;
+}
+
+.article-list li{
+    list-style: none;
+    border-bottom: 1px solid gray;
+}
